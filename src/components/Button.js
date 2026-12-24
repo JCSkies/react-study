@@ -1,12 +1,14 @@
 import React from 'react'
 import PropTypes from 'prop-types'
 
-const Button = ({ color, text}) => {
+const Button = ({ color, text, onToggle }) => {
     function onClick() {
         alert("I love you! ❤️")
+        console.log("Maya loves Jooli ❤️❤️❤️❤️❤️❤️")
     }
     return (
-    <button onClick={onClick} style = {{ backgroundColor: color}} className='btn'>
+    <button onClick={onClick} style = {{ backgroundColor: color}} className='btn'
+    onToggle = { onToggle }>
         {text}
     </button> 
     )
@@ -26,6 +28,7 @@ Button.defaultProps = {
 Button.propTypes = {
     text: PropTypes.string,
     color: PropTypes.string,
+    onClick: PropTypes.func.isRequired
 }
 
 

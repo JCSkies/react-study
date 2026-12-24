@@ -1,13 +1,13 @@
 import Button from "./Button"
 import PropTypes from 'prop-types'
 
-const Header = ({ title = 'HI ITS MEEEEEE'}) => {
+const Header = ({ title = 'HI ITS MEEEEEE', onAdd }) => {
   return (
     <header className='header' style={headingStyle}>
         <h1>{title}</h1>
         <div style={buttonListStyle}>
-          <Button color='green' text='Click me!'/>
-          <Button color='#4ab9ff' text='Also me!!' onClick={ alert("I love you ❤️❤️❤️❤️") }/>
+          <Button color='green' text='Add'
+          onClick={ onAdd }/>
         </div>
     </header>
     
@@ -15,8 +15,7 @@ const Header = ({ title = 'HI ITS MEEEEEE'}) => {
 }
 
 const headingStyle = {
-  color: '#7ff4ff',
-  backgroundColor: 'black',
+  color: '#152c2e',
 }
 
 const buttonListStyle = {
